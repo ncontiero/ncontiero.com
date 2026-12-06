@@ -58,7 +58,7 @@ export function ContactForm({ formTranslations }: ContactFormProps) {
   return (
     <form onSubmit={form.handleSubmit(onSubmit)}>
       <Form.Fieldset>
-        <Label className="text-base font-bold" htmlFor="name">
+        <Label className="text-base/normal font-bold" htmlFor="name">
           {formTranslations.name.label}
         </Label>
         <Input
@@ -74,7 +74,7 @@ export function ContactForm({ formTranslations }: ContactFormProps) {
       </Form.Fieldset>
 
       <Form.Fieldset>
-        <Label className="text-base font-bold" htmlFor="email">
+        <Label className="text-base/normal font-bold" htmlFor="email">
           {formTranslations.email.label}
         </Label>
         <Input
@@ -90,7 +90,7 @@ export function ContactForm({ formTranslations }: ContactFormProps) {
       </Form.Fieldset>
 
       <Form.Fieldset>
-        <Label className="text-base font-bold" htmlFor="message">
+        <Label className="text-base/normal font-bold" htmlFor="message">
           {formTranslations.message.label}
         </Label>
         <Textarea
