@@ -4,6 +4,10 @@ trustPolicy: no-downgrade
 trustPolicyExcludePrune: true
 shellEmulator: true
 
+permissions:
+  rules: {}
+  unused: prune
+
 allowBuilds:
   "@parcel/watcher": true
   "@swc/core": true
